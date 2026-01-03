@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DigitalHub — Маркетплейс 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Модальное окно соглашения -->
+    <div id="safety-overlay">
+        <div class="safety-modal">
+            <h1>Внимание!</h1>
+            <p>Вы входите на торговую площадку. <br><br>
+            Администрация сайта <b>не несет ответственности</b> за последствия. Мы не отвечаем за "скам", блокировки или потерю средств. <br><br>
+            Только после согласия вы можете пользоваться сайтом.</p>
+            <button class="btn-main" onclick="closeSafety()">Я ПОНИМАЮ И СОГЛАСЕН</button>
+        </div>
+    </div>
+
+    <header class="main-header">
+        <div class="logo">DigitalMarket 2026</div>
+        <div class="search-bar"><input type="text" placeholder="Поиск игр и приложений..."></div>
+    </header>
+
+    <div class="layout">
+        <!-- Боковое меню с категориями -->
+        <aside class="sidebar">
+            <div class="nav-section">
+                <div class="nav-title">Мессенджеры и Соцсети</div>
+                <ul class="nav-list">
+                    <li>Telegram (Premium, Stars, Аккаунты, Каналы, Боты)</li>
+                    <li>Discord (Nitro, Украшения, Аккаунты, Серверы)</li>
+                    <li>VK (Голоса, Группы)</li>
+                    <li>YouTube (Premium, Каналы)</li>
+                    <li>Twitch / TikTok / Instagram / X</li>
+                </ul>
+            </div>
+            
+            <div class="nav-section">
+                <div class="nav-title">Магазины и Консоли</div>
+                <ul class="nav-list">
+                    <li>Steam / Epic Games / EA / Battle.net</li>
+                    <li>PlayStation Store / Xbox / Nintendo</li>
+                </ul>
+            </div>
+
+            <div class="nav-section">
+                <div class="nav-title">Онлайн-игры</div>
+                <ul class="nav-list">
+                    <li>MMORPG (WoW, Lineage 2, Albion)</li>
+                    <li>Шутеры (CS2, Dota 2, Valorant)</li>
+                    <li>Мобильные (Genshin, Brawl Stars)</li>
+                </ul>
+            </div>
+        </aside>
+
+        <main>
+            <!-- Разделы (Фильтры) -->
+            <div class="type-tabs">
+                <div class="tab active">Аккаунты</div>
+                <div class="tab">Читы</div>
+                <div class="tab">Подписки</div>
+                <div class="tab special">🔥 БУСТ</div>
+                <div class="tab special">🔑 КЛЮЧИ</div>
+                <div class="tab special">💻 ОФЛАЙН АКТИВАЦИЯ</div>
+                <div class="tab">Прочее</div>
+            </div>
+
+            <!-- Сетка товаров -->
+            <div class="product-grid" id="productGrid">
+                <!-- Карточка генерируется здесь или через JS -->
+                <div class="product-card">
+                    <div class="badge-row">
+                        <span class="badge">Telegram</span>
+                        <span class="badge-type">Подписки</span>
+                    </div>
+                    <h3>Telegram Premium (12 месяцев)</h3>
+                    <div class="price">1 450 ₽</div>
+                    <button class="btn-main" onclick="openBuy(this)">КУПИТЬ</button>
+
+                    <div class="buy-form">
+                        <input type="text" placeholder="Введите ваш @username или почту" class="buyer-input">
+                        <button class="btn-buy-confirm" onclick="processOrder(this)">ОПЛАТИТЬ</button>
+                    </div>
+
+                    <div class="seller-info-box">
+                        <strong>ДАННЫЕ ПОКУПАТЕЛЯ ДЛЯ ВАС:</strong><br>
+                        <span class="res-data"></span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
